@@ -90,7 +90,7 @@ flowchart LR
 ### Run locally
 
 ```bash
-git clone https://github.com/<your-username>/ledgerline.git
+git clone https://github.com/harshalvk/ledgerline.git
 cd ledgerline
 
 # start Postgres, Redis, NATS, etc.
