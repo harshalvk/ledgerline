@@ -142,10 +142,6 @@ Integration tests spin up their own Postgres and NATS containers via testcontain
 4. **Failures are expected.** Sagas compensate, consumers retry, poison messages go to a dead-letter queue.
 5. **Least privilege everywhere.** Per-service database roles, mTLS between services.
 
-## Acknowledgements
-
-Built while following Fiston's course. All credit for the original design and teaching goes to the course author. Course ideas and chapters: https://www.fiston.dev/ideas
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
